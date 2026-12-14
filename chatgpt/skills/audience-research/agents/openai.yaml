@@ -1,0 +1,14 @@
+interface:
+  display_name: Audience Research
+  short_description: Pesquisa de avatar e Voice of Customer
+  default_prompt: Use $audience-research para investigar meu público com evidências
+    reais.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

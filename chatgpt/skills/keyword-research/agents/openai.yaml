@@ -1,0 +1,13 @@
+interface:
+  display_name: Keyword Research
+  short_description: Pesquisa de palavras-chave e demanda
+  default_prompt: Use $keyword-research para mapear a demanda e as buscas do meu mercado.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

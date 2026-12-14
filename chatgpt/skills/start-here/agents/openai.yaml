@@ -1,0 +1,13 @@
+interface:
+  display_name: Start Here
+  short_description: Diagnóstico e orquestração de marketing
+  default_prompt: Use $start-here para diagnosticar meu negócio e organizar a pesquisa.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
